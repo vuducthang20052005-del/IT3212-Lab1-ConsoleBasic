@@ -1,0 +1,14 @@
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\Lab1_ConsoleBasic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\Lab1_ConsoleBasic.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\Lab1_ConsoleBasic.AssemblyInfo.cs
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\Lab1_ConsoleBasic.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\bin\Debug\net8.0\Lab1_ConsoleBasic.exe
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\bin\Debug\net8.0\Lab1_ConsoleBasic.deps.json
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\bin\Debug\net8.0\Lab1_ConsoleBasic.runtimeconfig.json
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\bin\Debug\net8.0\Lab1_ConsoleBasic.dll
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\bin\Debug\net8.0\Lab1_ConsoleBasic.pdb
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\Lab1_ConsoleBasic.dll
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\refint\Lab1_ConsoleBasic.dll
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\Lab1_ConsoleBasic.pdb
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\Lab1_ConsoleBasic.genruntimeconfig.cache
+C:\Users\admin\Downloads\thang\IT3212_Lab1_Vũ Đức Thắng_20232360\Lab1_ConsoleBasic\obj\Debug\net8.0\ref\Lab1_ConsoleBasic.dll
